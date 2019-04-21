@@ -5,6 +5,7 @@ Denmark is one of the most progressive countries in the globe and it has a large
 SKILLED MIGRATION VISAS
 Denmark has some requirements for an individual to be eligible in applying for Skilled Migration Visa. Denmark produced a list of all occupations in demand in the country. This is a good news for all highly skilled professionals and skilled workers who are included in the occupation list as you can earn additional points being listed. The Danish Skilled Migration Visa is managed by a points based system and will base the scores on your age, education, experience and other qualification.
 
+DANISH GREEN CARD SCHEME
 If you want to seek for work and live in Denmark, you can be granted with a Permanent Residence Permit. A Denmark Resident and Work Permit under the Danish Green Card Scheme visa is issued based on the individuals evaluation visa the points system.
 
 [Migration and Visas](https://migrationandvisas.com)
